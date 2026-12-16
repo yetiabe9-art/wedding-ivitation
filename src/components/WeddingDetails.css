@@ -1,0 +1,506 @@
+
+/* GLOBAL COLORS */
+
+:root {
+  --wedding-burgundy: #55171c;
+  --wedding-dark: #481317;
+  --wedding-cream: #eee4d8;
+  --wedding-paper: #f8f4eb;
+  --wedding-muted: #c9b4aa;
+}
+
+/* RECEPTION INFO */
+
+.reception-section {
+  padding: 50px 20px;
+  background:
+    linear-gradient(rgba(248,244,235,.82), rgba(248,244,235,.82)),
+    url("/assets/vintage-background.png") center/cover;
+}
+
+.reception-card {
+  position: relative;
+  max-width: 800px;
+  margin: auto;
+  padding: 55px 35px;
+  text-align: center;
+  color: var(--wedding-cream);
+  background: var(--wedding-burgundy);
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0,0,0,.18);
+  overflow: hidden;
+}
+
+.reception-card h2,
+.schedule-card h2 {
+  font-family: Georgia, serif;
+  font-size: 29px;
+  margin-bottom: 45px;
+}
+
+.reception-intro {
+  font-size: 24px;
+  margin-bottom: 35px;
+}
+
+.reception-day {
+  display: flex;
+  justify-content: center;
+  gap: 45px;
+  color: var(--wedding-muted);
+  font-size: 19px;
+  margin-bottom: 35px;
+}
+
+.reception-date {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 55px;
+}
+
+.date-number {
+  font-size: 65px;
+}
+
+.date-details {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  border-left: 1px solid var(--wedding-muted);
+  padding-left: 22px;
+  font-size: 25px;
+}
+
+.reception-times {
+  display: flex;
+  justify-content: center;
+  gap: 45px;
+  margin-bottom: 65px;
+}
+
+.reception-times div {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.reception-times span,
+.countdown-area p {
+  color: var(--wedding-muted);
+  font-size: 16px;
+}
+
+.reception-times strong {
+  font-size: 24px;
+  font-weight: normal;
+}
+
+.countdown-area {
+  margin-bottom: 50px;
+}
+
+.countdown-area p {
+  margin-bottom: 20px;
+}
+
+.countdown {
+  font-size: 22px;
+}
+
+/* CALENDAR */
+
+.calendar-card {
+  max-width: 520px;
+  margin: auto;
+  padding: 35px 25px;
+  color: var(--wedding-burgundy);
+  background: var(--wedding-cream);
+  border-radius: 14px;
+}
+
+.calendar-card h3 {
+  font-family: cursive;
+  font-size: 27px;
+  font-weight: normal;
+  font-style: italic;
+  margin-bottom: 25px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #bba69a;
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  border-top: 3px solid var(--wedding-burgundy);
+  padding-top: 12px;
+  row-gap: 12px;
+}
+
+.calendar-weekday,
+.calendar-day {
+  min-height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.calendar-weekday {
+  color: #927c72;
+  font-size: 14px;
+}
+
+.calendar-day {
+  font-size: 16px;
+}
+
+.wedding-day {
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  color: white;
+  background: var(--wedding-burgundy);
+  border-radius: 50%;
+  box-shadow: 0 3px 6px rgba(0,0,0,.2);
+  font-weight: bold;
+}
+
+.calendar-button {
+  margin-top: 35px;
+  padding: 13px 30px;
+  border: 1px solid var(--wedding-cream);
+  background: transparent;
+  color: var(--wedding-cream);
+  font-family: Georgia, serif;
+  font-size: 17px;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.calendar-button:hover {
+  background: var(--wedding-cream);
+  color: var(--wedding-burgundy);
+}
+
+/* WEDDING SCHEDULE */
+
+.schedule-section {
+  padding: 60px 20px;
+  background:
+    linear-gradient(rgba(248,244,235,.82), rgba(248,244,235,.82)),
+    url("/assets/vintage-background.png") center/cover;
+}
+
+.schedule-card {
+  max-width: 960px;
+  margin: auto;
+  padding: 65px 45px;
+  color: var(--wedding-cream);
+  background: var(--wedding-burgundy);
+  border-radius: 17px;
+  box-shadow: 0 10px 25px rgba(0,0,0,.16);
+}
+
+.schedule-card h2 {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.timeline {
+  position: relative;
+  max-width: 650px;
+  margin: auto;
+}
+
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 15px;
+  bottom: 15px;
+  width: 1px;
+  background: #d1bcb0;
+  transform: translateX(-50%);
+}
+
+.timeline-item {
+  display: grid;
+  grid-template-columns: 1fr 50px 1.5fr;
+  align-items: center;
+  min-height: 110px;
+  position: relative;
+}
+
+.timeline-time {
+  text-align: right;
+  padding-right: 20px;
+  font-size: 25px;
+}
+
+.timeline-dot {
+  position: relative;
+  z-index: 2;
+  width: 19px;
+  height: 19px;
+  justify-self: center;
+  border-radius: 50%;
+  background: var(--wedding-cream);
+  border: 3px solid #bca39a;
+}
+
+.timeline-event {
+  padding-left: 20px;
+  color: var(--wedding-muted);
+  font-size: 21px;
+  line-height: 1.6;
+}
+
+.timeline-icon {
+  position: absolute;
+  left: -100px;
+  font-size: 30px;
+}
+
+/* GUESTBOOK */
+
+.guestbook-section {
+  padding: 70px 20px;
+  background:
+    linear-gradient(rgba(248,244,235,.78), rgba(248,244,235,.78)),
+    url("/assets/vintage-background.png") center/cover;
+}
+
+.guestbook-form-card {
+  max-width: 740px;
+  margin: 0 auto 90px;
+  padding: 75px 65px;
+  background: rgba(255,255,255,.55);
+  border: 1px solid rgba(120,80,70,.12);
+  border-radius: 22px;
+  box-shadow: 0 8px 20px rgba(0,0,0,.10);
+}
+
+.guestbook-form-card h2 {
+  text-align: center;
+  color: var(--wedding-burgundy);
+  font-size: 29px;
+  margin-bottom: 45px;
+}
+
+.guestbook-form-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.guestbook-form-card input,
+.guestbook-form-card textarea {
+  width: 100%;
+  padding: 20px 25px;
+  border: 1.5px solid var(--wedding-burgundy);
+  border-radius: 14px;
+  outline: none;
+  background: transparent;
+  color: var(--wedding-burgundy);
+  font-family: Georgia, serif;
+  font-size: 18px;
+}
+
+.guestbook-form-card input::placeholder,
+.guestbook-form-card textarea::placeholder {
+  color: #a58f87;
+}
+
+.guestbook-form-card input:focus,
+.guestbook-form-card textarea:focus {
+  box-shadow: 0 0 0 3px rgba(85,23,28,.10);
+}
+
+.guestbook-form-card textarea {
+  min-height: 170px;
+  resize: vertical;
+}
+
+.guestbook-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.guestbook-heart {
+  color: var(--wedding-burgundy);
+  font-size: 35px;
+}
+
+.guestbook-actions button {
+  padding: 17px 40px;
+  border: none;
+  border-radius: 40px;
+  background: var(--wedding-burgundy);
+  color: white;
+  font-family: Georgia, serif;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.guestbook-actions button:hover {
+  background: #77272d;
+  transform: translateY(-2px);
+}
+
+/* GUEST MESSAGES */
+
+.guestbook-messages {
+  max-width: 930px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.guest-message {
+  padding: 28px;
+  border: 1px solid #c6b3a9;
+  border-radius: 14px;
+  background: rgba(255,255,255,.5);
+  color: var(--wedding-burgundy);
+}
+
+.guest-message-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.guest-message-header strong {
+  font-size: 19px;
+}
+
+.guest-message-header span {
+  color: #927c72;
+  font-size: 14px;
+}
+
+.guest-message p {
+  font-size: 19px;
+  line-height: 1.6;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 650px) {
+  .reception-section,
+  .schedule-section,
+  .guestbook-section {
+    padding: 35px 12px;
+  }
+
+  .reception-card {
+    padding: 40px 18px;
+  }
+
+  .reception-card h2,
+  .schedule-card h2 {
+    font-size: 23px;
+  }
+
+  .reception-intro {
+    font-size: 17px;
+  }
+
+  .reception-day {
+    gap: 25px;
+    font-size: 15px;
+  }
+
+  .date-number {
+    font-size: 52px;
+  }
+
+  .date-details {
+    font-size: 20px;
+  }
+
+  .reception-times {
+    gap: 30px;
+  }
+
+  .countdown {
+    font-size: 16px;
+  }
+
+  .calendar-card {
+    padding: 25px 12px;
+  }
+
+  .schedule-card {
+    padding: 40px 15px;
+  }
+
+  .timeline-item {
+    grid-template-columns: 75px 25px 1fr;
+    min-height: 95px;
+  }
+
+  .timeline::before {
+    left: 87px;
+  }
+
+  .timeline-time {
+    font-size: 17px;
+    padding-right: 8px;
+  }
+
+  .timeline-event {
+    font-size: 15px;
+    padding-left: 12px;
+  }
+
+  .timeline-dot {
+    width: 15px;
+    height: 15px;
+  }
+
+  .timeline-icon {
+    display: none;
+  }
+
+  .guestbook-form-card {
+    padding: 40px 20px;
+    margin-bottom: 45px;
+  }
+
+  .guestbook-form-card h2 {
+    font-size: 24px;
+  }
+
+  .guestbook-form-card input,
+  .guestbook-form-card textarea {
+    font-size: 15px;
+  }
+
+  .guestbook-actions button {
+    padding: 14px 25px;
+    font-size: 14px;
+  }
+
+  .guest-message {
+    padding: 20px;
+  }
+
+  .guest-message-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .guest-message p {
+    font-size: 16px;
+  }
+}

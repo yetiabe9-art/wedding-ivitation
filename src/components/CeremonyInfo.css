@@ -1,0 +1,232 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&display=swap');
+
+/* PAGE BACKGROUND */
+
+.ceremony-page {
+  width: 100%;
+  min-height: 100vh;
+  padding: 35px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f5f0e6;
+  font-family: 'Cormorant Garamond', serif;
+}
+
+.ceremony-page * {
+  box-sizing: border-box;
+}
+
+/* MAIN BURGUNDY CARD */
+
+.ceremony-card {
+  position: relative;
+  width: 100%;
+  max-width: 850px;
+  min-height: 900px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+  color: #f5eadb;
+
+  background: linear-gradient(
+    145deg,
+    #5b111a,
+    #4a0e15,
+    #5b121b
+  );
+
+  box-shadow: 0 5px 25px rgba(60, 30, 20, 0.15);
+}
+
+/* CENTER CONTENT */
+
+.ceremony-content {
+  position: relative;
+  z-index: 2;
+
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+  padding: 75px 30px;
+}
+
+/* HEADING */
+
+.ceremony-heading {
+  font-family: Georgia, serif;
+  font-size: 30px;
+  font-weight: bold;
+  letter-spacing: 3px;
+  margin: 0 0 55px;
+}
+
+/* INTRODUCTION */
+
+.ceremony-intro {
+  font-size: 29px;
+  line-height: 1.6;
+  text-align: center;
+  margin: 0 0 55px;
+  font-weight: 400;
+}
+
+/* COUPLE SECTION */
+
+.couple-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.couple-name {
+  font-size: clamp(42px, 7vw, 76px);
+  font-weight: 300;
+  line-height: 1.2;
+  text-align: center;
+  margin: 0;
+  white-space: normal;
+}
+
+.couple-ampersand {
+  font-size: 55px;
+  font-style: italic;
+  margin: 22px 0;
+  line-height: 1;
+}
+
+/* WEDDING DETAILS */
+
+.wedding-details {
+  margin-top: 75px;
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.wedding-details h3 {
+  font-size: 27px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  margin: 0 0 18px;
+}
+
+/* SMALL DECORATIVE DIVIDER */
+
+.detail-divider {
+  width: 75px;
+  height: 1px;
+  background: #d4af72;
+  margin-bottom: 18px;
+}
+
+.venue {
+  font-size: 28px;
+  line-height: 1.4;
+  margin: 0;
+}
+
+/* FLORAL DECORATIONS */
+
+.floral-corner {
+  position: absolute;
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* TABLET */
+
+@media (max-width: 768px) {
+
+  .ceremony-page {
+    padding: 20px 12px;
+  }
+
+  .ceremony-card {
+    min-height: 850px;
+  }
+
+  .ceremony-content {
+    padding: 65px 25px;
+  }
+
+  .ceremony-heading {
+    font-size: 26px;
+    margin-bottom: 45px;
+  }
+
+  .ceremony-intro {
+    font-size: 25px;
+    margin-bottom: 45px;
+  }
+
+  .couple-name {
+    font-size: clamp(38px, 7vw, 55px);
+  }
+
+  .wedding-details {
+    margin-top: 65px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+
+  .ceremony-page {
+    padding: 12px 8px;
+  }
+
+  .ceremony-card {
+    min-height: 760px;
+  }
+
+  .ceremony-content {
+    padding: 65px 15px;
+  }
+
+  .ceremony-heading {
+    font-size: 21px;
+    letter-spacing: 2px;
+    margin-bottom: 40px;
+  }
+
+  .ceremony-intro {
+    font-size: 20px;
+    line-height: 1.6;
+    margin-bottom: 40px;
+  }
+
+  .couple-name {
+    font-size: clamp(30px, 8vw, 40px);
+  }
+
+  .couple-ampersand {
+    font-size: 40px;
+    margin: 20px 0;
+  }
+
+  .wedding-details {
+    margin-top: 55px;
+  }
+
+  .wedding-details h3 {
+    font-size: 21px;
+  }
+
+  .venue {
+    font-size: 21px;
+  }
+}

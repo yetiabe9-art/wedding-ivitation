@@ -1,0 +1,96 @@
+
+.wedding-location {
+  padding: 80px 6%;
+  background: #fdfaf7;
+  text-align: center;
+}
+
+.location-heading span {
+  color: #b58b72;
+  letter-spacing: 4px;
+  font-size: 12px;
+}
+
+.location-heading h2 {
+  font-family: Georgia, serif;
+  font-size: 38px;
+  color: #49382f;
+  margin: 15px 0;
+}
+
+.location-heading p {
+  color: #777;
+}
+
+.venue-card {
+  max-width: 850px;
+  margin: 40px auto;
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 8px 30px rgba(0,0,0,.08);
+}
+
+.venue-image {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+}
+
+.venue-info {
+  padding: 25px;
+}
+
+.venue-info h3 {
+  font-family: Georgia, serif;
+  font-size: 27px;
+  color: #49382f;
+}
+
+.venue-info p {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  color: #777;
+}
+
+.direction-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #80604e;
+  color: white;
+  padding: 12px 24px;
+  text-decoration: none;
+  border-radius: 30px;
+  margin-top: 15px;
+}
+
+.map-container {
+  max-width: 1000px;
+  height: 400px;
+  margin: 35px auto 0;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.map-container iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+@media (max-width: 600px) {
+  .location-heading h2 {
+    font-size: 29px;
+  }
+
+  .venue-image {
+    height: 230px;
+  }
+
+  .map-container {
+    height: 300px;
+  }
+}

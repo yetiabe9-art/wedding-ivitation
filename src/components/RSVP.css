@@ -1,0 +1,204 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500&display=swap');
+
+/* BACKGROUND */
+
+.rsvp-section {
+  min-height: 100vh;
+  padding: 70px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f5f0e6;
+  font-family: 'Cormorant Garamond', serif;
+}
+
+/* BURGUNDY CARD */
+
+.rsvp-card {
+  position: relative;
+  width: 100%;
+  max-width: 850px;
+  padding: 80px 35px;
+  overflow: hidden;
+  text-align: center;
+  color: #f5eadb;
+
+  background: linear-gradient(
+    145deg,
+    #5b111a,
+    #4a0e15,
+    #5b121b
+  );
+
+  border: 1px solid #b9955d;
+
+  box-shadow:
+    0 15px 40px rgba(60, 30, 20, 0.2);
+}
+
+/* INNER BORDER */
+
+.rsvp-card::before {
+  content: "";
+  position: absolute;
+  inset: 12px;
+  border: 1px solid rgba(197, 164, 109, 0.65);
+  pointer-events: none;
+}
+
+/* CONTENT */
+
+.rsvp-content {
+  position: relative;
+  z-index: 2;
+}
+
+/* SUBTITLE */
+
+.rsvp-subtitle {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 11px;
+  letter-spacing: 4px;
+  color: #c9aa76;
+}
+
+/* HEADING */
+
+.rsvp-section h2 {
+  font-size: clamp(48px, 7vw, 75px);
+  font-weight: 400;
+  margin: 15px 0;
+  color: #f5eadb;
+}
+
+/* DECORATIVE DIVIDER */
+
+.rsvp-divider {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin: 20px auto;
+  color: #c9aa76;
+  font-size: 25px;
+}
+
+.rsvp-divider::before,
+.rsvp-divider::after {
+  content: "";
+  width: 65px;
+  height: 1px;
+  background: #b9955d;
+}
+
+/* DESCRIPTION */
+
+.rsvp-section p {
+  font-size: 23px;
+  line-height: 1.6;
+  color: #e5d5bd;
+  margin-bottom: 35px;
+}
+
+/* FORM */
+
+.rsvp-section form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 380px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+/* INPUTS */
+
+.rsvp-section input {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 16px;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(201,170,118,0.55);
+  color: #fff5e6;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 11px;
+  letter-spacing: 1px;
+  outline: none;
+  transition: 0.3s ease;
+}
+
+.rsvp-section input::placeholder {
+  color: #c9b69b;
+}
+
+.rsvp-section input:focus {
+  border-color: #e3c58e;
+  background: rgba(255,255,255,0.09);
+}
+
+/* BUTTON */
+
+.rsvp-section button {
+  padding: 17px;
+  margin-top: 12px;
+  background: #c5a46d;
+  color: #4a0e15;
+  border: 1px solid #c5a46d;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 11px;
+  letter-spacing: 3px;
+  cursor: pointer;
+  transition: 0.4s ease;
+}
+
+.rsvp-section button:hover {
+  background: transparent;
+  color: #f5eadb;
+  transform: translateY(-3px);
+}
+
+/* FOOTER */
+
+.rsvp-footer {
+  margin-top: 45px;
+  font-size: 17px;
+  letter-spacing: 5px;
+  color: #c9aa76;
+}
+
+/* FLORAL DECORATIONS */
+
+.rsvp-card .floral-corner {
+  opacity: 0.8;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+  .rsvp-section {
+    padding: 40px 15px;
+  }
+
+  .rsvp-card {
+    padding: 75px 25px;
+  }
+
+  .rsvp-section h2 {
+    font-size: 45px;
+  }
+
+  .rsvp-section p {
+    font-size: 18px;
+  }
+
+  .rsvp-subtitle {
+    font-size: 9px;
+    letter-spacing: 2px;
+  }
+
+  .rsvp-footer {
+    font-size: 14px;
+  }
+}

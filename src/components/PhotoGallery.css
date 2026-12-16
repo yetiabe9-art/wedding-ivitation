@@ -1,0 +1,210 @@
+
+.wedding-gallery {
+  position: relative;
+  width: 100%;
+  min-height: 1050px;
+  padding: 60px 20px;
+  overflow: hidden;
+  text-align: center;
+
+  background-color: #f8f4eb;
+  background-image:
+    linear-gradient(
+      rgba(248, 244, 235, 0.85),
+      rgba(248, 244, 235, 0.85)
+    ),
+    url("/images/vintage-background.png");
+
+  background-size: cover;
+  background-position: center;
+}
+
+.gallery-title {
+  color: #54191d;
+  font-family: "Times New Roman", serif;
+  font-size: 32px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  margin-bottom: 65px;
+}
+
+.gallery-carousel {
+  position: relative;
+  width: 100%;
+  max-width: 1000px;
+  height: 750px;
+  margin: auto;
+  perspective: 1200px;
+}
+
+.gallery-slide {
+  position: absolute;
+  top: 0;
+  left: 50%;
+
+  width: 600px;
+  height: 750px;
+  padding: 35px;
+
+  background: #fff;
+  border-radius: 28px;
+
+  box-shadow: 0 8px 30px rgba(0,0,0,.12);
+
+  transform: translateX(-50%) scale(.6);
+  opacity: 0;
+
+  transition:
+    transform .7s ease,
+    opacity .7s ease;
+
+  overflow: hidden;
+}
+
+.gallery-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Main photo */
+.gallery-slide.active {
+  transform: translateX(-50%) scale(1);
+  opacity: 1;
+  z-index: 5;
+}
+
+/* Side photos */
+.gallery-slide.prev {
+  transform: translateX(-105%) scale(.75) rotateY(12deg);
+  opacity: .75;
+  z-index: 3;
+  cursor: pointer;
+}
+
+.gallery-slide.next {
+  transform: translateX(5%) scale(.75) rotateY(-12deg);
+  opacity: .75;
+  z-index: 3;
+  cursor: pointer;
+}
+
+/* Far photos */
+.gallery-slide.far-prev {
+  transform: translateX(-165%) scale(.55) rotateY(20deg);
+  opacity: .35;
+  z-index: 1;
+}
+
+.gallery-slide.far-next {
+  transform: translateX(65%) scale(.55) rotateY(-20deg);
+  opacity: .35;
+  z-index: 1;
+}
+
+/* Hide remaining photos */
+.gallery-slide.hidden {
+  opacity: 0;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Navigation */
+.gallery-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+
+  width: 50px;
+  height: 50px;
+
+  border: none;
+  border-radius: 50%;
+
+  background: rgba(70,70,70,.65);
+  color: #54191d;
+
+  font-size: 35px;
+  line-height: 1;
+  cursor: pointer;
+
+  z-index: 10;
+  transition: .3s;
+}
+
+.gallery-arrow:hover {
+  background: #54191d;
+  color: white;
+}
+
+.gallery-prev {
+  left: 5%;
+}
+
+.gallery-next {
+  right: 5%;
+}
+
+/* Counter */
+.gallery-counter {
+  margin-top: 45px;
+  color: #a18b83;
+  font-family: Georgia, serif;
+  font-size: 19px;
+  letter-spacing: 2px;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .wedding-gallery {
+    min-height: 750px;
+    padding: 45px 10px;
+  }
+
+  .gallery-title {
+    font-size: 25px;
+    margin-bottom: 45px;
+  }
+
+  .gallery-carousel {
+    height: 520px;
+  }
+
+  .gallery-slide {
+    width: 75%;
+    height: 500px;
+    padding: 18px;
+  }
+
+  .gallery-slide.prev {
+    transform: translateX(-90%) scale(.7);
+  }
+
+  .gallery-slide.next {
+    transform: translateX(-10%) scale(.7);
+  }
+
+  .gallery-slide.far-prev,
+  .gallery-slide.far-next {
+    opacity: .15;
+  }
+
+  .gallery-arrow {
+    width: 38px;
+    height: 38px;
+    font-size: 27px;
+  }
+
+  .gallery-prev {
+    left: 0;
+  }
+
+  .gallery-next {
+    right: 0;
+  }
+
+  .gallery-counter {
+    margin-top: 25px;
+  }
+}

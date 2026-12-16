@@ -1,0 +1,51 @@
+
+
+.floating-hearts {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  pointer-events: none;
+
+  /* Keep hearts behind website content */
+  z-index: 0;
+}
+
+.floating-heart {
+  position: absolute;
+  bottom: -50px;
+
+  color: #a10f20;
+  opacity: 0;
+
+  animation: heartFlow linear infinite;
+  text-shadow: 0 2px 8px rgba(120, 0, 0, 0.2);
+}
+
+@keyframes heartFlow {
+  0% {
+    transform: translateY(0) translateX(0) rotate(0);
+    opacity: 0;
+  }
+
+  15% {
+    opacity: 0.35;
+  }
+
+  50% {
+    transform: translateY(-50vh) translateX(35px) rotate(20deg);
+    opacity: 0.45;
+  }
+
+  100% {
+    transform: translateY(-110vh) translateX(-30px) rotate(-20deg);
+    opacity: 0;
+  }
+}
+.floating-hearts {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 10;
+}
