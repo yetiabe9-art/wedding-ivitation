@@ -2,7 +2,7 @@
 import React from "react";
 import "./SaveTheDate.css";
 
-import flowerImage from "../assets/flower3.jpg";
+import flowerImage from "../assets/flower3.JPG";
 import couplePhoto from "../assets/picture 3.jpg";
 
 

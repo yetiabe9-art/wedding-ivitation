@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import flowerImage from "../assets/flower3.jpg";
+import flowerImage from "../assets/flower3.JPG";
 import './WeddingCover.css';
 
 const WeddingCover = ({ onOpen, onStartMusic }) => {
