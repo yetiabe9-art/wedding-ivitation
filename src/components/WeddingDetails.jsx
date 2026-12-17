@@ -1,16 +1,16 @@
 
 import React, { useEffect, useState } from "react";
-import flowerImage from "../assets/flower3.jpg";
+// import flowerImage from "../assets/flower3.jpg";
 import "./WeddingDetails.css";
 
 // WEDDING DATE
 const weddingDate = new Date(2027, 1, 21, 18, 0, 0);
-<div className="ceremony-flowers">
+{/* <div className="ceremony-flowers">
                         <img
                           src={flowerImage}
                           alt="Burgundy and ivory wedding flowers"
                         />
-                      </div>
+                      </div> */}
 
 // Schedule information
 const schedule = [
